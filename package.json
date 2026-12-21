@@ -1,7 +1,7 @@
 {
   "name": "koishi-plugin-adapter-iirose",
   "description": "[IIROSE-蔷薇花园](https://iirose.com/)适配器",
-  "version": "0.15.3",
+  "version": "0.15.4",
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "files": [
@@ -21,7 +21,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/iirose-plugins/koishi-plugin-adapter-iirose.git"
+    "url": "git+https://github.com/iirose-plugins/adapter-iirose.git"
   },
   "homepage": "https://github.com/iirose-plugins/koishi-plugin-adapter-iirose",
   "keywords": [
